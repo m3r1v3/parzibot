@@ -1,7 +1,7 @@
 <div align="center">
     <img src="https://github.com/m3r1v3/Parzibot/blob/main/assets/Parzibot.svg" width="64">
     <h1 align="center">Parzibot</h1>
-    <h2 align="center">Powerful and Useful Discord Bot on Python</h2>
+    <h2 align="center">Powerful and Useful Discord Bot</h2>
     <p>
         This Discord Bot have got a lot of features.
         We're making the bot that we're using.
@@ -127,11 +127,6 @@
         <table>
             <tr><td>BOT_TOKEN</td><td>Alphanumeric phrase that acts as the authorization code for the bot</td></tr>
             <tr><td>DATABASE_URL</td><td>String that bot uses to connect to a database</td></tr>
-            <tr><td>API_URL</td><td>Link on API of Parzibot</td></tr>
-            <tr><td>BASIC_COMMANDS</td><td>Number that enables (1) or disables (0) Basic Commands</td></tr>
-            <tr><td>GAME_COMMANDS</td><td>Number that enables (1) or disables (0) Game Commands</td></tr>
-            <tr><td>MUSIC_COMMANDS</td><td>Number that enables (1) or disables (0) Music Commands</td></tr>
-            <tr><td>MOD_COMMANDS</td><td>Number that enables (1) or disables (0) Mod Commands</td></tr>
         </table>
     </p>
 </div>

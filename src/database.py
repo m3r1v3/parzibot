@@ -6,7 +6,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
-engine = create_engine(os.environ.get('DATABASE_URL'))
+engine = create_engine("sqlite:///data.db")
 Base = declarative_base()
 
 Session = sessionmaker(bind=engine)
@@ -29,7 +29,8 @@ class Role(Base):
     def get_role(server: str):
         try:
             return session.query(Role).filter_by(server=server).first().role
-        except AttributeError: return None
+        except AttributeError:
+            return None
 
     @staticmethod
     def delete(server: str):
@@ -37,4 +38,8 @@ class Role(Base):
         session.commit()
 
     def __repr__(self):
-        return "<Role(id='%s', role='%s', server='%s')>" % (self.id, self.role, self.server)
+        return "<Role(id='%s', role='%s', server='%s')>" % (
+            self.id,
+            self.role,
+            self.server,
+        )
